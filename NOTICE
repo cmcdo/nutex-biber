@@ -1,0 +1,50 @@
+nutex-biber: a C port of Biber 2.21, made for NuTeX.
+
+The package as a whole is distributed under the Artistic License 2.0 (LICENSE), the licence of Biber. It contains work derived
+from the programs and data below, each under its own licence, whose notices follow.
+
+Biber 2.21 (lib/Biber.pm and lib/Biber/*.pm, bin/biber, lib/Biber/LaTeX/Recode.pm and recode_data.xml)
+    Copyright 2009-2012 François Charette and Philip Kime, all rights reserved.
+    Copyright 2012-2025 Philip Kime, all rights reserved.
+    This module is free software. You can redistribute it and/or modify it under the terms of the Artistic License 2.0.
+    This program is distributed in the hope that it will be useful, but without any warranty; without even the implied
+    warranty of merchantability or fitness for a particular purpose.
+    (LICENSE)
+
+Text::BibTeX 0.89 and its C library btparse (src/biber_bib.c, src/biber_name.c, src/biber_name_btlower.h)
+    Copyright (c) 1997-2000 by Gregory P. Ward. All rights reserved. This file is part of the Text::BibTeX library. This
+    library is free software; you may redistribute it and/or modify it under the same terms as Perl itself.
+    nutex-biber takes it under the Artistic License of Perl (LICENSES/Artistic-1.0-Perl.txt).
+
+Unicode::Collate 1.31 (src/biber_collate.c)
+    The Unicode::Collate module for perl was written by SADAHIRO Tomoyuki, <SADAHIRO@cpan.org>. This module is Copyright(C)
+    2001-2021, SADAHIRO Tomoyuki. Japan. All rights reserved.
+    This module is free software; you can redistribute it and/or modify it under the same terms as Perl itself.
+    nutex-biber takes it under the Artistic License of Perl (LICENSES/Artistic-1.0-Perl.txt).
+
+Unicode::Collate::Locale 1.31 (src/biber_collate.c, the tailorings in src/biber_ducet.c)
+    The Unicode::Collate::Locale module for perl was written by SADAHIRO Tomoyuki, <SADAHIRO@cpan.org>. This module is
+    Copyright(C) 2004-2020, SADAHIRO Tomoyuki. Japan. All rights reserved.
+    This module is free software; you can redistribute it and/or modify it under the same terms as Perl itself.
+    nutex-biber takes it under the Artistic License of Perl (LICENSES/Artistic-1.0-Perl.txt).
+
+The Unicode data: DUCET 13.0.0 (allkeys.txt, in src/biber_ducet.c) and the Unicode Character Database 15.0.0 as Perl 5.38
+builds it (src/biber_unitab.c, src/biber_const_nv.h); tests/data holds Unicode's GraphemeBreakTest and NormalizationTest
+    Copyright © 1991-2026 Unicode, Inc.
+    Distributed under the Unicode License v3 (LICENSES/Unicode-3.0.txt).
+
+sombok 2.4.0, in Unicode-LineBreak 2019.001 (its Unicode 8.0.0 tables, in src/biber_unitab.c)
+    Sombok is Copyright (C) 2009-2014, by Hatuka*nezumi - IKEDA Soji.
+    It is free software; you can redistribute it and/or modify it under the terms of either: a) the GNU General Public
+    License as published by the Free Software Foundation; either version 1, or (at your option) any later version, or b) the
+    "Artistic License".
+    nutex-biber takes it under the Artistic License (LICENSES/Artistic-1.0-Perl.txt).
+
+Business::ISBN 3.009 and Business::ISBN::Data 20240209.001 (src/biber_isbn.c, src/biber_isbntab.c)
+    Copyright © 2001-2024, brian d foy <briandfoy@pobox.com>. All rights reserved.
+    Copyright © 2002-2024, brian d foy <briandfoy@pobox.com>. All rights reserved. (Business::ISBN::Data)
+    This module is licensed under the Artistic License 2.0 (LICENSE).
+    The ISBN ranges come from the RangeMessage.xml of the International ISBN Agency that Business::ISBN::Data bundles.
+
+The rest (the runtime of Perl values, the regular expressions, the XML reader, MD5, the API, the tests and tools) was written
+for nutex-biber and is distributed with it under the Artistic License 2.0.
